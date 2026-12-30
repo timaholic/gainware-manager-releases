@@ -2,9 +2,30 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Gainware</title>
-        <item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><title>1.0.8</title><pubDate>Wed, 30 Dec 2026 04:12:11 +0000</pubDate><link>https://gainware.io/software</link><sparkle:version>9</sparkle:version><sparkle:shortVersionString>1.0.8</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><description>&lt;h3&gt;Gainware Chat 1.5.0&lt;/h3&gt;
+        <item>
+            <title>1.0.9</title>
+            <pubDate>Tue, 29 Dec 2026 22:55:05 -0700</pubDate>
+            <link>https://gainware.io/software</link>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Updates on external drives</h3>
+<p>Gainware no longer asks you to move the app to Applications when you open it from a writable external drive. You’ll still see the reminder when you open it from a read-only disk image.</p>
+]]></description>
+            <enclosure url="https://github.com/timaholic/gainware-manager-releases/releases/download/v1.0.9/Gainware-1.0.9.dmg" length="50552582" type="application/octet-stream" sparkle:edSignature="IvrPWyUP0+aX2XP7C6usgb+qFtXhRvUhv3+HErjLv13rXtm1FakO4eI48eGOpWY73aDfqpdh4Qeqitm6PbI1DA=="/>
+        </item>
+        <item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+            <title>1.0.8</title>
+            <pubDate>Wed, 30 Dec 2026 04:12:11 +0000</pubDate>
+            <link>https://gainware.io/software</link>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description>&lt;h3&gt;Gainware Chat 1.5.0&lt;/h3&gt;
 &lt;p&gt;Open Gainware Chat in Gainware to see five new Mac screenshots. The updated 18-page User Manual covers reviewing speech, tracking replies in Show Desk, setting up a stage display and handing a session to a standby host. The guide works offline.&lt;/p&gt;
-</description><enclosure url="https://github.com/timaholic/gainware-manager-releases/releases/download/v1.0.8/Gainware-1.0.8.dmg" type="application/octet-stream" length="50450770" sparkle:edSignature="J4Ld+2T58+dBjqJSyUZu2UCTQ/GZzXomCvkNzh+x/F0/NwgRsxlIVTN50i109UU6nsqsm5+3zlvSraoFlsGRAA==" /></item>
+</description>
+            <enclosure url="https://github.com/timaholic/gainware-manager-releases/releases/download/v1.0.8/Gainware-1.0.8.dmg" type="application/octet-stream" length="50450770" sparkle:edSignature="J4Ld+2T58+dBjqJSyUZu2UCTQ/GZzXomCvkNzh+x/F0/NwgRsxlIVTN50i109UU6nsqsm5+3zlvSraoFlsGRAA=="/>
+        </item>
         <item>
             <title>1.0.7</title>
             <pubDate>Tue, 29 Dec 2026 20:37:59 -0700</pubDate>
