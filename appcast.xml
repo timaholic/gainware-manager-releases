@@ -3,6 +3,17 @@
     <channel>
         <title>Gainware</title>
         <item>
+            <title>1.0.10</title>
+            <pubDate>Wed, 30 Dec 2026 01:14:34 -0700</pubDate>
+            <link>https://gainware.io/software</link>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.0.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Tour Set Creator 3.7.0 adds Production Handoff. See the new controls in the gallery and open the updated offline guide to set an exact timecode cut, switch guitar patches and bring in tuning notes.</p>
+]]></description>
+            <enclosure url="https://github.com/timaholic/gainware-manager-releases/releases/download/v1.0.10/Gainware-1.0.10.dmg" length="50937757" type="application/octet-stream" sparkle:edSignature="NsA7nDdRwTez9+4un9ARXN6dLlAPFYxqy/MUGOYfQiWKG+xEDMJwAfdQp+KOFumhf9QSl/WoGsjNJ26NLzraBg=="/>
+        </item>
+        <item>
             <title>1.0.9</title>
             <pubDate>Tue, 29 Dec 2026 22:55:05 -0700</pubDate>
             <link>https://gainware.io/software</link>
