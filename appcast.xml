@@ -3,6 +3,15 @@
     <channel>
         <title>Gainware</title>
         <item>
+            <title>1.0.7</title>
+            <pubDate>Tue, 29 Dec 2026 20:37:59 -0700</pubDate>
+            <link>https://gainware.io/software</link>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/timaholic/gainware-manager-releases/releases/download/v1.0.7/Gainware-1.0.7.dmg" length="50232318" type="application/octet-stream" sparkle:edSignature="6YP3Nri7ZvRbGBkk5R1Z8rzuWaxn9PVpMPRzxycaK6VvBy2KlVgpQFF15EhIuN3o5sLBS2HgVdJrWV+VdKWyCA=="/>
+        </item>
+        <item>
             <title>1.0.6</title>
             <pubDate>Tue, 29 Dec 2026 02:17:48 -0700</pubDate>
             <link>https://gainware.io/software</link>
