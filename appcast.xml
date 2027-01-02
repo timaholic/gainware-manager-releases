@@ -3,6 +3,35 @@
     <channel>
         <title>Gainware</title>
         <item>
+            <title>1.0.12</title>
+            <pubDate>Sat, 02 Jan 2027 02:43:05 -0700</pubDate>
+            <link>https://gainware.io/software</link>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.0.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Trace 0.8.24 · # Gainware Trace 0.8.24 · Timecode through song changes
+
+Build 43 · January 2, 2027 · Apple silicon · macOS 14 or later
+
+Auto Adaptive now follows programmed moves between two automatically timed songs when the incoming timecode matches the project rate. A mute during a changeover or a fader move one frame before the next song can stay at its original position. Existing shows need no conversion.
+
+## Before soundcheck
+
+1. In **Settings → Sync → Timecode**, select the LTC input or MTC port and choose **Auto Adaptive**. Apply with output disarmed.
+2. Play continuous code from at least two seconds before the earliest move. Confirm the incoming rate and the “Before” readout for the upcoming song.
+3. With the console isolated from the PA, check a move in the break, the last frame before the next song and the first downbeat. Repeat after stopping and starting the clock.
+
+Trace waits for a confirmed forward crossing. Starting in a gap, seeking over a move or recovering a lost clock skips earlier gap cues. A short rewind stays in the same playback pass to prevent duplicate triggers. The gap rate does not set the next song’s speed.
+
+Saved maps keep priority. The automatic gap rule applies only between two inferred songs, with matching project-rate input. If a song has a custom map or the incoming rate differs during the break, place the move inside a verified mapped range. Fixed mode is unchanged.
+
+## Verification
+
+Offline tests covered six project rates, both MTC quarter-frame alignments, LTC boundaries, subframe moves, mixed-rate song changes, brief rewinds, clock loss and reopening saved shows. Rehearse on the intended hardware before live use.</p>
+]]></description>
+            <enclosure url="https://github.com/timaholic/gainware-manager-releases/releases/download/v1.0.12/Gainware-1.0.12.dmg" length="53619152" type="application/octet-stream" sparkle:edSignature="j3f3mFHpDV2iMMW22b3fOMKkZIvo8uecVnVnwc0tAVYvd3TDXLjtEoV8w76EaTLYiPBCc3JVphfj5LJuYfmqBw=="/>
+        </item>
+        <item>
             <title>1.0.11</title>
             <pubDate>Sat, 02 Jan 2027 00:21:02 -0700</pubDate>
             <link>https://gainware.io/software</link>
