@@ -3,6 +3,17 @@
     <channel>
         <title>Gainware</title>
         <item>
+            <title>1.0.11</title>
+            <pubDate>Sat, 02 Jan 2027 00:21:02 -0700</pubDate>
+            <link>https://gainware.io/software</link>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.0.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Tour Set Creator 3.8.0 adds Song Name Generator and Tempo Taper. Explore seven new screenshots and learn both workflows in the updated offline manual.</p>
+]]></description>
+            <enclosure url="https://github.com/timaholic/gainware-manager-releases/releases/download/v1.0.11/Gainware-1.0.11.dmg" length="52966110" type="application/octet-stream" sparkle:edSignature="06vXcL3ve1FRalHDWSKsV9ibmn1g6ZIClCIXCXe48Ug+f00nkI5XxnA68ig9ygnv18idhfoP8oOwkTLxgwxPAg=="/>
+        </item>
+        <item>
             <title>1.0.10</title>
             <pubDate>Wed, 30 Dec 2026 01:14:34 -0700</pubDate>
             <link>https://gainware.io/software</link>
